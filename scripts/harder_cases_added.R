@@ -1,0 +1,5 @@
+source("R/bounds.R"); n <- 85; g <- expand.grid(i = 0:(n - 1), j = 0:n)
+hit <- vapply(seq_len(nrow(g)), function(v) { x <- arm(list(k = 2, n = n, w = c(g$i[v], 0), e = 0, a = c(0, 0)), 1:2); y <- arm(list(k = 2, n = n, w = c(0, 0), e = g$j[v], a = c(0, 0)), 1:2)
+  passes(x, y, .9) }, TRUE)
+out <- data.frame(withdrawal = c(.95, .8, .6, .4, .2)); out$added <- vapply(out$withdrawal, function(p) sum((dbinom(g$i, n, p) * dbinom(g$j, n, .9 * p))[hit]), 0)
+print(out); write.csv(out, "results/tail_added.csv", row.names = FALSE)

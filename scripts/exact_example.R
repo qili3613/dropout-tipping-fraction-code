@@ -1,0 +1,10 @@
+source("R/bounds.R"); library(parallel)
+n <- 85; f <- 1:29; p <- (.999 - .01) / (28 - .01)
+x <- function(e, i) arm(list(k = 29, n = n, w = c(rep(0, 27), i, 0), e = c(e, rep(0, 27)), a = rep(0, 29)), f)
+y <- function(j) arm(list(k = 29, n = n, w = rep(0, 29), e = c(rep(0, 27), j), a = rep(0, 29)), f)
+stopifnot(abs(ends(model(c(p, rep(0, 27)), c(rep(0, 27), .1, 0), f), model(c(rep(0, 27), .999), rep(0, 29), f), .1)$lower) < 1e-12)
+g <- expand.grid(e = 0:20, i = 0:30, j = 80:85); g <- g[g$e + g$i < n, ]
+chance <- dbinom(g$e, n, p) * dbinom(g$i, n - g$e, .1) * dbinom(g$j, n, .999)
+hit <- do.call(rbind, mclapply(seq_len(nrow(g)), function(v) { a <- x(g$e[v], g$i[v]); b <- y(g$j[v]); c(exceeds(a, b, .1), passes(a, b, .1)) }, mc.cores = 4))
+out <- data.frame(tip = .1, n, false = sum(chance[hit[, 1]]), added = sum(chance[hit[, 2]]), left_out = 1 - sum(chance))
+print(out); write.csv(out, "results/exact_example.csv", row.names = FALSE)
