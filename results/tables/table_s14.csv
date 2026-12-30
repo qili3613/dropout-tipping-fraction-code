@@ -1,0 +1,83 @@
+"Table S14. Rare events after the risk set has shrunk, 4,000 trials per setting, nominal 2.5%"
+Patients leaving after step 1,Share leaving (%),"Later early hazard, total (%)",Steps with this hazard,True rho_tip,n per arm,Trials with no such event (%),"False claims, proposed (%)","False claims, added event at step 1 only (%)","False claims, added patients (%)"
+"Closure, both arms",50,2,2,0.5,85,42.3,21.3,0.3,0.0
+"Closure, both arms",50,2,2,0.5,250,9.0,10.7,5.3,1.2
+"Closure, both arms",50,2,2,0.5,"1,000",0.0,5.1,3.5,2.3
+"Closure, both arms",50,5,2,0.5,85,12.2,12.7,8.2,0.2
+"Closure, both arms",50,5,2,0.5,250,0.3,7.3,4.6,2.4
+"Closure, both arms",50,5,2,0.5,"1,000",0.0,4.8,3.9,3.2
+"Closure, both arms",50,7,2,0.5,85,5.0,10.1,5.0,1.6
+"Closure, both arms",50,7,2,0.5,250,0.0,7.0,4.7,2.9
+"Closure, both arms",50,7,2,0.5,"1,000",0.0,4.3,3.5,2.8
+"Closure, both arms",75,2,2,0.5,85,64.2,19.0,0.8,0.0
+"Closure, both arms",75,2,2,0.5,250,28.9,19.1,10.2,0.0
+"Closure, both arms",75,2,2,0.5,"1,000",0.6,6.9,5.3,1.9
+"Closure, both arms",75,5,2,0.5,85,33.3,30.8,14.4,0.0
+"Closure, both arms",75,5,2,0.5,250,4.6,10.5,7.0,1.5
+"Closure, both arms",75,5,2,0.5,"1,000",0.0,5.1,4.3,2.0
+"Closure, both arms",75,7,2,0.5,85,21.5,21.5,19.7,0.0
+"Closure, both arms",75,7,2,0.5,250,1.2,9.1,7.4,1.9
+"Closure, both arms",75,7,2,0.5,"1,000",0.0,4.4,3.9,2.7
+"Closure, both arms",90,2,2,0.5,85,83.9,17.0,2.4,0.0
+"Closure, both arms",90,2,2,0.5,250,59.8,20.3,10.2,0.0
+"Closure, both arms",90,2,2,0.5,"1,000",14.1,12.4,11.0,0.3
+"Closure, both arms",90,5,2,0.5,85,64.8,40.4,15.2,0.0
+"Closure, both arms",90,5,2,0.5,250,28.3,27.0,24.7,0.0
+"Closure, both arms",90,5,2,0.5,"1,000",0.8,7.6,6.8,2.2
+"Closure, both arms",90,7,2,0.5,85,54.6,49.1,29.2,0.0
+"Closure, both arms",90,7,2,0.5,250,16.8,16.9,16.8,0.0
+"Closure, both arms",90,7,2,0.5,"1,000",0.1,7.3,6.3,2.7
+"Withdrawal, experimental arm",50,2,2,0,85,42.2,26.3,0.2,0.0
+"Withdrawal, experimental arm",50,2,2,0,250,8.5,10.3,5.4,0.7
+"Withdrawal, experimental arm",50,2,2,0,"1,000",0.0,5.2,4.2,2.5
+"Withdrawal, experimental arm",50,5,2,0,85,12.4,12.9,9.6,0.2
+"Withdrawal, experimental arm",50,5,2,0,250,0.2,7.0,4.4,2.4
+"Withdrawal, experimental arm",50,5,2,0,"1,000",0.0,4.4,3.3,2.5
+"Withdrawal, experimental arm",50,7,2,0,85,5.1,11.2,5.2,1.9
+"Withdrawal, experimental arm",50,7,2,0,250,0.0,6.3,4.3,2.4
+"Withdrawal, experimental arm",50,7,2,0,"1,000",0.0,4.1,3.3,2.9
+"Withdrawal, experimental arm",75,2,2,0,85,65.0,31.5,0.9,0.0
+"Withdrawal, experimental arm",75,2,2,0,250,28.6,24.3,14.9,0.0
+"Withdrawal, experimental arm",75,2,2,0,"1,000",0.7,7.8,6.4,2.0
+"Withdrawal, experimental arm",75,5,2,0,85,34.3,33.5,21.3,0.0
+"Withdrawal, experimental arm",75,5,2,0,250,4.5,10.8,7.5,2.0
+"Withdrawal, experimental arm",75,5,2,0,"1,000",0.0,5.4,4.4,2.4
+"Withdrawal, experimental arm",75,7,2,0,85,22.6,22.6,22.0,0.0
+"Withdrawal, experimental arm",75,7,2,0,250,1.0,9.3,7.5,1.9
+"Withdrawal, experimental arm",75,7,2,0,"1,000",0.0,5.1,4.5,2.7
+"Withdrawal, experimental arm",90,2,2,0,85,83.9,31.5,7.1,0.0
+"Withdrawal, experimental arm",90,2,2,0,250,61.0,35.7,22.2,0.0
+"Withdrawal, experimental arm",90,2,2,0,"1,000",14.0,14.0,13.5,0.1
+"Withdrawal, experimental arm",90,5,2,0,85,64.5,50.7,29.8,0.0
+"Withdrawal, experimental arm",90,5,2,0,250,28.6,28.2,28.0,0.0
+"Withdrawal, experimental arm",90,5,2,0,"1,000",0.6,7.7,7.2,2.8
+"Withdrawal, experimental arm",90,7,2,0,85,55.1,51.4,43.2,0.0
+"Withdrawal, experimental arm",90,7,2,0,250,18.2,18.2,18.2,0.0
+"Withdrawal, experimental arm",90,7,2,0,"1,000",0.1,7.1,6.6,2.7
+"Closure, both arms",50,2,2 to 5,0.5,85,43.2,17.1,0.2,0.0
+"Closure, both arms",50,2,2 to 5,0.5,250,8.1,9.1,3.2,0.3
+"Closure, both arms",50,2,2 to 5,0.5,"1,000",0.0,4.7,3.1,1.9
+"Closure, both arms",50,5,2 to 5,0.5,85,12.5,13.8,4.2,0.0
+"Closure, both arms",50,5,2 to 5,0.5,250,0.2,7.2,3.6,1.6
+"Closure, both arms",50,5,2 to 5,0.5,"1,000",0.0,4.3,3.2,2.5
+"Closure, both arms",50,7,2 to 5,0.5,85,5.3,10.7,5.0,0.4
+"Closure, both arms",50,7,2 to 5,0.5,250,0.0,6.1,3.4,1.7
+"Closure, both arms",50,7,2 to 5,0.5,"1,000",0.0,4.1,3.2,2.2
+"Closure, both arms",75,2,2 to 5,0.5,85,66.0,15.0,0.5,0.0
+"Closure, both arms",75,2,2 to 5,0.5,250,28.7,14.9,6.6,0.0
+"Closure, both arms",75,2,2 to 5,0.5,"1,000",0.7,6.7,4.9,1.3
+"Closure, both arms",75,5,2 to 5,0.5,85,35.3,27.6,8.2,0.0
+"Closure, both arms",75,5,2 to 5,0.5,250,4.3,9.9,6.3,0.3
+"Closure, both arms",75,5,2 to 5,0.5,"1,000",0.0,6.0,4.8,2.5
+"Closure, both arms",75,7,2 to 5,0.5,85,23.0,22.4,15.1,0.0
+"Closure, both arms",75,7,2 to 5,0.5,250,1.6,9.3,6.7,1.2
+"Closure, both arms",75,7,2 to 5,0.5,"1,000",0.0,5.0,4.3,2.5
+"Closure, both arms",90,2,2 to 5,0.5,85,84.7,14.3,1.7,0.0
+"Closure, both arms",90,2,2 to 5,0.5,250,61.0,15.2,7.1,0.0
+"Closure, both arms",90,2,2 to 5,0.5,"1,000",14.2,11.1,9.4,0.0
+"Closure, both arms",90,5,2 to 5,0.5,85,67.0,34.3,10.0,0.0
+"Closure, both arms",90,5,2 to 5,0.5,250,29.3,24.5,20.3,0.0
+"Closure, both arms",90,5,2 to 5,0.5,"1,000",0.7,8.3,7.2,1.3
+"Closure, both arms",90,7,2 to 5,0.5,85,56.5,42.5,19.8,0.0
+"Closure, both arms",90,7,2 to 5,0.5,250,17.4,17.9,16.6,0.0
+"Closure, both arms",90,7,2 to 5,0.5,"1,000",0.1,6.9,6.1,1.9

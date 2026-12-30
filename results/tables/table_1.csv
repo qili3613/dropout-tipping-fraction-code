@@ -1,0 +1,7 @@
+"Table 1. Gain in restricted mean event-free time (days) in the ursodeoxycholic acid trial, with the worst case when a fraction rho of losses may depart from independent censoring. Losses are withdrawals, or withdrawals and closure where stated"
+Horizon,"Losses, active / placebo",Reference (95% CI),"Worst case, rho = 0.25","Worst case, rho = 0.5","Worst case, rho = 1","Lower limit, rho = 1","Limit, tipping fraction","Limit, 1 added patient per arm"
+2 years,3 / 8,54 (16 to 92),46,40,32,−9.4,45%,12%
+3 years,3 / 12,141 (63 to 218),123,109,93,12.6,None,86%
+"3 years, with closure",13 / 17,141 (63 to 218),101,85,77,−3.3,41%,24%
+4 years,7 / 15,245 (121 to 369),198,167,150,23.8,None,None
+"4 years, with closure",35 / 23,245 (121 to 369),143,92,58,−64.4,30%,20%

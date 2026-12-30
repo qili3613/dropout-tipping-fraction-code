@@ -1,0 +1,9 @@
+"Table S8. Worst timing, average timing and random selection at 4 years, effects in days"
+Losses examined,Fraction affected (%),Worst timing,"Average timing, equation (5)","Departures chosen by prognosis, S1.6","Random selection, mean of 400 draws","Random selection, smallest","Random selection, largest"
+Withdrawals,0,245.0,245.0,245.0,245.0,245.0,245.0
+Withdrawals,25,197.9,221.3,178.0,219.2,197.8,241.4
+Withdrawals,50,167.4,197.5,160.9,195.4,167.7,220.2
+Withdrawals,100,150.0,150.0,150.0,149.1,149.1,149.1
+Withdrawals and closure,25,143.2,198.4,124.3,191.1,166.1,215.0
+Withdrawals and closure,50,92.5,151.7,87.3,143.0,111.7,168.9
+Withdrawals and closure,100,58.4,58.4,58.4,58.4,58.4,58.4

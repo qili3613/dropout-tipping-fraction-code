@@ -1,0 +1,6 @@
+Table S9. Gain in mean time free of exacerbation (days) in the dornase alfa trial
+Analysis,Horizon (days),"Patients, active / placebo","Events, active / placebo","Losses, active / placebo",Reference (95% CI),"Worst case, rho = 0.5","Worst case, rho = 1","Lower limit, rho = 1","Lower limit, rho = 1, 1 added patient per arm","Limit, tipping fraction, both ways"
+Withdrawals,160,322 / 325,101 / 139,4 / 8,10.5 (2.9 to 18.1),9.7,9.4,1.7,1.1,None
+Without 6 patients on antibiotics at entry,160,318 / 323,100 / 138,4 / 8,10.3 (2.7 to 18.0),9.5,9.2,1.5,0.9,None
+Withdrawals,120,322 / 325,86 / 116,3 / 4,6.8 (1.7 to 11.9),6.4,6.1,0.9,0.5,None
+All losses before 168 days,168,322 / 325,103 / 139,39 / 41,11.4 (3.3 to 19.5),10.1,10.1,1.9,1.3,None

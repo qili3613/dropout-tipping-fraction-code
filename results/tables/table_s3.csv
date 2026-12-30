@@ -1,0 +1,6 @@
+"Table S3. Very small trials with closure, 20,000 trials per setting"
+Design,n per arm,Trials with an empty risk set (%),False claims among analyzed trials (%),False claims among all trials (%),"False claims among analyzed trials, added patients (%)"
+Spread,20,1.64,3.0,2.9,0.5
+Spread,40,0.04,2.6,2.6,0.9
+Heavy,20,7.47,2.7,2.5,0.6
+Heavy,40,0.31,2.3,2.3,0.9

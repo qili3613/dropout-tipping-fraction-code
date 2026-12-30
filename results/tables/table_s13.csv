@@ -1,0 +1,10 @@
+"Table S13. Trials like the first example, 4,000 trials per setting, nominal 2.5%"
+Horizon (days),True rho_tip,Early hazard of the active arm,Chance of an event by 90 days (%),Chance of an event by 180 days (%),"False claims, proposed (%)","False claims, added patients (%)",Error of the usual interval (%)
+720,0.456,As estimated,0.0,1.2,2.4,0.0,2.4
+720,0.456,0.5 times the mean,0.3,0.6,2.6,0.1,1.7
+720,0.456,Mean of both arms,0.6,1.2,2.5,0.1,3.0
+720,0.456,2 times the mean,1.2,2.4,3.3,0.4,3.4
+"1,440",0.933,As estimated,0.0,1.2,2.6,1.0,2.4
+"1,440",0.932,0.5 times the mean,0.3,0.6,2.6,1.2,2.2
+"1,440",0.933,Mean of both arms,0.6,1.2,2.7,1.1,2.5
+"1,440",0.933,2 times the mean,1.2,2.4,2.7,1.2,2.9

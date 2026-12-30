@@ -1,0 +1,14 @@
+"Table S4. Exact event times analyzed on 3 grids, with closure, 4,000 trials per setting"
+Design,n per arm,True rho_tip,"False claims, 1 day (%)","False claims, 10 days (%)","False claims, 30 days (%)","False claims, 1 day, best sample price only (%)","False claims, 1 day, added patients (%)","Empty risk set, 1 day (%)","Mean estimate of L(rho_tip), 1 day","Mean standard error, 1 day","Empirical standard deviation, 1 day"
+Spread,85,0.271,2.2,2.3,2.4,2.8,1.1,0.00,0.013,0.619,0.618
+Spread,250,0.271,2.1,2.2,2.4,2.4,1.7,0.00,−0.006,0.363,0.370
+Spread,"1,000",0.271,1.7,2.0,2.4,2.0,1.5,0.00,−0.003,0.181,0.177
+Heavy,85,0.374,1.9,1.9,2.2,2.7,1.0,0.05,0.004,0.635,0.645
+Heavy,250,0.374,2.2,2.2,2.5,2.5,1.8,0.00,0.011,0.372,0.370
+Heavy,"1,000",0.374,2.6,2.8,3.2,2.9,2.4,0.00,0.001,0.186,0.187
+Early,85,0.416,2.8,2.7,2.6,3.1,1.5,0.00,0.006,0.647,0.661
+Early,250,0.416,2.9,2.8,2.6,3.3,2.0,0.00,0.010,0.378,0.385
+Early,"1,000",0.416,2.2,2.1,1.8,2.4,1.7,0.00,0.001,0.190,0.190
+Crossing,85,0.178,2.6,2.5,2.2,2.8,1.4,0.00,0.012,0.626,0.631
+Crossing,250,0.178,2.1,1.8,1.5,2.3,1.3,0.00,−0.005,0.367,0.362
+Crossing,"1,000",0.178,2.1,1.9,1.3,2.2,1.9,0.00,−0.002,0.184,0.184

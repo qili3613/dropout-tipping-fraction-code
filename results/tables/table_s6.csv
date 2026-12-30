@@ -1,0 +1,17 @@
+"Table S6. First example with other rules for dating events and closing follow-up, effects in days"
+Rule,Horizon and losses examined,"Events, active / placebo","Losses, active / placebo","Under observation at the horizon, active / placebo",Reference (95% CI),"Worst case, rho = 1","Lower limit, rho = 1","Limit, tipping fraction","Limit, 1 added patient per arm"
+Recorded date of the event (main analysis),"2 years, withdrawals",27 / 45,3 / 8,73 / 52,53.8 (15.7 to 91.9),32.4,−9.4,45%,12%
+Recorded date of the event (main analysis),"4 years, withdrawals",27 / 45,7 / 15,26 / 17,245.0 (120.6 to 369.4),150.0,23.8,None,None
+Recorded date of the event (main analysis),"4 years, withdrawals and closure",27 / 45,35 / 23,26 / 17,245.0 (120.6 to 369.4),58.4,−64.4,30%,20%
+Event dated at the last visit if that was earlier,"2 years, withdrawals",27 / 45,3 / 8,73 / 52,54.6 (16.3 to 93.0),33.2,−8.9,47%,12%
+Event dated at the last visit if that was earlier,"4 years, withdrawals",27 / 45,7 / 15,25 / 17,244.6 (120.1 to 369.0),149.6,23.3,None,None
+Event dated at the last visit if that was earlier,"4 years, withdrawals and closure",27 / 45,35 / 23,25 / 17,244.6 (120.1 to 369.0),58.7,−64.1,30%,20%
+Follow-up stopped at the last visit,"2 years, withdrawals",26 / 43,3 / 9,73 / 52,50.5 (12.7 to 88.4),29.2,−12.4,37%,2%
+Follow-up stopped at the last visit,"4 years, withdrawals",26 / 43,8 / 17,25 / 17,231.0 (106.1 to 355.9),130.7,4.6,None,41%
+Follow-up stopped at the last visit,"4 years, withdrawals and closure",26 / 43,36 / 25,25 / 17,231.0 (106.1 to 355.9),40.5,−82.1,25%,16%
+"Recorded date of the event, closure on May 31, 1992","2 years, withdrawals",18 / 36,3 / 8,61 / 43,51.5 (13.1 to 89.9),30.4,−11.7,37%,3%
+"Recorded date of the event, closure on May 31, 1992","3 years, withdrawals",18 / 36,3 / 12,28 / 16,127.3 (46.8 to 207.8),81.0,−2.1,90%,44%
+"Recorded date of the event, closure on May 31, 1992","4 years, withdrawals",18 / 36,5 / 12,2 / 3,234.2 (101.5 to 367.0),136.4,2.5,None,50%
+"Follow-up stopped at the last visit, closure on May 31, 1992","2 years, withdrawals",18 / 34,3 / 9,61 / 43,48.2 (10.0 to 86.3),27.1,−14.7,28%,0%
+"Follow-up stopped at the last visit, closure on May 31, 1992","3 years, withdrawals",18 / 34,3 / 14,28 / 16,120.4 (40.1 to 200.6),73.0,−9.7,59%,32%
+"Follow-up stopped at the last visit, closure on May 31, 1992","4 years, withdrawals",18 / 34,5 / 14,2 / 3,218.3 (84.8 to 351.8),117.6,−16.2,51%,34%

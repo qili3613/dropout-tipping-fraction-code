@@ -1,0 +1,7 @@
+"Table S5. Influence of the grid at a horizon of 1,440 days, effects in days"
+Step (days),Reference effect,"Worst case, all withdrawals",Lower limit of the worst case,"Lower limit for the tipping fraction, closure counted as loss (%)"
+1,239.5,147.5,23.9,32.2
+10,239.4,146.9,23.9,32.5
+30,237.6,146.2,24.7,33.0
+60,231.1,142.0,22.6,31.8
+90,230.8,143.9,27.0,34.5

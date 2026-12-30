@@ -1,0 +1,12 @@
+"Table 2. False claims of robustness (%) at the true tipping fraction, nominal 2.5%"
+Design,Closure,"Proposed, n = 100","Proposed, n = 250","Proposed, n = 1,000","Band, n = 100","Band, n = 250","Band, n = 1,000","Average, n = 250","Average, n = 1,000"
+Spread,No,2.3,2.3,2.7,1.8,1.8,2.0,7.9,18.0
+Spread,Yes,2.5,2.6,1.9,2.0,2.2,1.4,–,–
+Heavy,No,1.9,1.9,2.5,1.4,1.4,1.9,17.3,54.9
+Heavy,Yes,2.4,2.2,2.0,1.9,1.7,1.5,–,–
+Early,No,2.4,2.5,2.3,1.9,1.8,1.7,7.7,16.3
+Early,Yes,2.5,2.4,2.2,2.0,1.9,1.8,–,–
+Crossing,No,2.0,1.8,2.6,1.6,1.2,1.9,6.1,12.8
+Crossing,Yes,2.4,2.6,2.4,1.7,1.8,1.8,–,–
+Kink,No,1.8,1.6,1.6,1.8,1.7,1.8,19.6,56.8
+Kink,Yes,2.2,1.9,1.4,2.3,2.3,1.8,–,–

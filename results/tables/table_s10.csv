@@ -1,0 +1,7 @@
+"Table S10. Exact false claim rate when few patients remain in the experimental risk set, nominal 2.5%"
+"Withdrawal at the start, experimental arm (%)",n = 85 per arm (%),n = 250 per arm (%),"n = 1,000 per arm (%)","n = 85 per arm, added patients (%)"
+95,3.56,3.06,2.74,0.44
+80,2.85,2.60,2.53,1.34
+60,2.60,2.54,2.49,1.61
+40,2.58,2.47,2.48,1.46
+20,2.45,2.33,2.47,1.41

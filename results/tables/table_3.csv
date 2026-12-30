@@ -1,0 +1,7 @@
+"Table 3. Chance (%) of confirming a benefit when 10% of withdrawals may depart, trials without closure"
+Design,"Proposed, n = 100","Band, n = 100","Proposed, n = 250","Band, n = 250","Proposed, n = 1,000","Band, n = 1,000"
+Spread,7.8,6.1,12.7,9.9,36.4,32.0
+Heavy,26.7,21.8,53.7,47.5,98.8,98.2
+Early,19.9,16.1,42.9,35.4,94.2,92.0
+Crossing,3.8,2.6,4.5,3.1,10.4,8.1
+Kink,36.5,29.8,73.9,67.5,100.0,99.8
