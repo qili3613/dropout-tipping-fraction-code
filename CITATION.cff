@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: "Code for: What share of dropouts would overturn a survival benefit? Sharp bounds and a tipping fraction for restricted mean survival time"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Qingbin
+    affiliation: University of Sydney
+    orcid: "https://orcid.org/0009-0003-7882-1319"
