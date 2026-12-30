@@ -1,0 +1,11 @@
+"check","largest"
+"derivative gap, worst choice",2.74888778406535e-10
+"derivative gap, average choice",3.08841396901016e-10
+"single price against best price",5.55111512312578e-17
+"amount by which any other price beats the best",0
+"relative variance gap at other prices, against numerical derivatives",8.29680102398811e-10
+"smallest curve value below the limit found by the search",1.66264763068469e-09
+"largest curve value just above the limit",0
+"pairs of samples in the search check",1000
+"pairs with a positive limit at 1",165
+"pairs in which the test at 1 changes the limit",20
