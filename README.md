@@ -9,7 +9,7 @@ This package holds the R code and the stored results behind the article and its 
 | `R/` | `bounds.R` is the method. `designs.R` has the simulated designs. `udca_data.R` prepares the first example |
 | `scripts/` | One script for each set of results, see below |
 | `results/` | The stored results. `results/tables/` has every table of the article and the supplement |
-| `figure/` | Figure 1. `scripts/figure.py` also makes it as a TIFF file at 1,200 dpi |
+| `figure/` | Figure 1. `scripts/figure.wl` makes the PDF file with Wolfram. The PNG file is made from it at 600 dpi |
 | `tests/` | Checks of the code, see below |
 
 ## Data
@@ -38,13 +38,14 @@ guarded(x, y)
 
 ## How to run
 
-The versions used are in `versions.txt`. Run everything from the main folder, for example `Rscript scripts/udca_tables.R`. The simulations use up to 4 cores through forking, which does not work on Windows. `bash run_all.sh` makes all results again and then the tables. The simulations take most of the time. To get only the tables from the stored results, run `python3 scripts/tables.py`, which takes a few seconds.
+The versions used are in `versions.txt`. Run everything from the main folder, for example `Rscript scripts/udca_tables.R`. The simulations use up to 4 cores through forking, which does not work on Windows. `bash run_all.sh` makes all results again and then the tables. The simulations take most of the time. To get only the tables from the stored results, run `python3 scripts/tables.py`, which takes a few seconds. Figure 1 needs `wolframscript`, the font Times New Roman and `pdftoppm` from Poppler. Without `wolframscript`, `run_all.sh` keeps the stored figure.
 
 | Script | Makes | Used in | Random seed |
 |---|---|---|---|
 | `udca_tables.R` | `udca.csv`, `udca_rules.csv`, `udca_grid.csv`, `udca_ratio.csv` | Table 1, Tables S5 to S7 | none |
 | `earlier_closure.R` | `udca_closure.csv`, `udca_closure_days.csv` | Table S6, Section 6.2, Supplement S4 | none |
-| `figure_data.R`, `figure.py` | `curve.csv`, `draws.csv` | Figure 1 | 31 |
+| `missing_patients.R` | `udca_missing.csv` | Table S6, Section 6.2 | none |
+| `figure_data.R`, `figure.wl` | `curve.csv`, `draws.csv` | Figure 1 | 31 |
 | `hazard_ratios.R` | `ratios.csv` | Section 6.2 | none |
 | `entry_period.R` | `drift.csv` | Supplement S4 | none |
 | `random_selection.R` | `landmark.csv` | Table S8 | 9 |
@@ -72,6 +73,7 @@ The versions used are in `versions.txt`. Run everything from the main folder, fo
 | Test | What it checks |
 |---|---|
 | `check.R` | The derivatives against numerical differences, the variance at other prices, and the exact search against a dense evaluation of the limit |
+| `missing_patients.R` | The bounds and limits with the 10 missing patients against a second calculation that does not use `R/bounds.R`. It works on the times in days, takes the variance from the influence of each patient, and looks for the limit on a grid of fractions |
 | `random_laws.R` and `linear_program.py` | The bounds against a linear program over full event-time distributions in 300 random configurations |
 
 ## License
